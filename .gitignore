@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+
+models/
+*.safetensors
+
+logs/
+
+scratch/
+
+
+.env
+settings.json
+
+.pycache_tmp/
+.pycache_tmp_compile/
